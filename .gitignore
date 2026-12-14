@@ -21,6 +21,9 @@ dist/
 .coverage
 htmlcov/
 
+# Local experiment log (contains machine-specific paths)
+exercises/optional/llama_diag.log
+
 # Editor / OS
 .vscode/
 .idea/

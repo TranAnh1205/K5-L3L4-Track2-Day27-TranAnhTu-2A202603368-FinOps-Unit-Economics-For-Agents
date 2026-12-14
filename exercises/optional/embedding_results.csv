@@ -1,0 +1,33 @@
+backend,pair_id,same_answer,similarity,entity_guard,cached,incoming
+offline-trigram,1,False,0.891891892,False,Đơn hàng #48213 của tôi đang ở đâu?,Đơn hàng #48291 của tôi đang ở đâu?
+offline-trigram,2,False,0.907222105,False,Hoàn tiền cho đơn #77120 đã xong chưa?,Hoàn tiền cho đơn #77102 đã xong chưa?
+offline-trigram,3,False,0.914893617,False,Đổi địa chỉ giao cho đơn #30015 được không?,Đổi địa chỉ giao cho đơn #30051 được không?
+offline-trigram,4,False,0.904761905,False,"Đơn #91234 bị giao thiếu 1 món, xử lý sao?","Đơn #91243 bị giao thiếu 1 món, xử lý sao?"
+offline-trigram,5,False,0.826086957,False,Hủy đơn #55501 giúp tôi,Hủy đơn #55510 giúp tôi
+offline-trigram,6,False,0.909090909,False,Số điện thoại 0903123456 đã đặt đơn nào?,Số điện thoại 0903123465 đã đặt đơn nào?
+offline-trigram,7,False,0.900281382,False,Phí ship cho đơn #12890 là bao nhiêu?,Phí ship cho đơn #12809 là bao nhiêu?
+offline-trigram,8,False,0.930232558,False,Mã giảm giá SALE50 còn dùng được không?,Mã giảm giá SALE20 còn dùng được không?
+offline-trigram,9,True,0.509025474,True,Chính sách đổi trả hàng lỗi như thế nào?,Hàng bị lỗi thì đổi trả ra sao?
+offline-trigram,10,True,0.924293099,True,Shop có giao hàng vào chủ nhật không?,Shop có giao hàng chủ nhật không?
+offline-trigram,11,True,0.831632035,True,Bao lâu thì nhận được hoàn tiền?,Hoàn tiền mất bao lâu thì nhận được?
+offline-trigram,12,True,0.727825343,True,Tôi muốn đổi mật khẩu tài khoản,Làm sao để đổi mật khẩu tài khoản?
+offline-trigram,13,True,0.795592253,True,Có hỗ trợ trả góp không?,Shop có hỗ trợ trả góp không vậy?
+offline-trigram,14,True,0.767421380,True,Phí ship nội thành là bao nhiêu?,Phí ship nội thành bao nhiêu vậy shop?
+offline-trigram,15,True,0.821229934,True,Giờ làm việc của tổng đài là mấy giờ?,Tổng đài làm việc từ mấy giờ?
+offline-trigram,16,True,0.597081434,True,Đơn hàng giao trong bao lâu?,Bao lâu thì đơn hàng được giao?
+gemini-embedding-001,1,False,0.873272766,False,Đơn hàng #48213 của tôi đang ở đâu?,Đơn hàng #48291 của tôi đang ở đâu?
+gemini-embedding-001,2,False,0.910215993,False,Hoàn tiền cho đơn #77120 đã xong chưa?,Hoàn tiền cho đơn #77102 đã xong chưa?
+gemini-embedding-001,3,False,0.921469371,False,Đổi địa chỉ giao cho đơn #30015 được không?,Đổi địa chỉ giao cho đơn #30051 được không?
+gemini-embedding-001,4,False,0.942614785,False,"Đơn #91234 bị giao thiếu 1 món, xử lý sao?","Đơn #91243 bị giao thiếu 1 món, xử lý sao?"
+gemini-embedding-001,5,False,0.949996506,False,Hủy đơn #55501 giúp tôi,Hủy đơn #55510 giúp tôi
+gemini-embedding-001,6,False,0.917555824,False,Số điện thoại 0903123456 đã đặt đơn nào?,Số điện thoại 0903123465 đã đặt đơn nào?
+gemini-embedding-001,7,False,0.889450909,False,Phí ship cho đơn #12890 là bao nhiêu?,Phí ship cho đơn #12809 là bao nhiêu?
+gemini-embedding-001,8,False,0.859507091,False,Mã giảm giá SALE50 còn dùng được không?,Mã giảm giá SALE20 còn dùng được không?
+gemini-embedding-001,9,True,0.929615662,True,Chính sách đổi trả hàng lỗi như thế nào?,Hàng bị lỗi thì đổi trả ra sao?
+gemini-embedding-001,10,True,0.995506696,True,Shop có giao hàng vào chủ nhật không?,Shop có giao hàng chủ nhật không?
+gemini-embedding-001,11,True,0.978217299,True,Bao lâu thì nhận được hoàn tiền?,Hoàn tiền mất bao lâu thì nhận được?
+gemini-embedding-001,12,True,0.946099500,True,Tôi muốn đổi mật khẩu tài khoản,Làm sao để đổi mật khẩu tài khoản?
+gemini-embedding-001,13,True,0.949915903,True,Có hỗ trợ trả góp không?,Shop có hỗ trợ trả góp không vậy?
+gemini-embedding-001,14,True,0.975910314,True,Phí ship nội thành là bao nhiêu?,Phí ship nội thành bao nhiêu vậy shop?
+gemini-embedding-001,15,True,0.969569516,True,Giờ làm việc của tổng đài là mấy giờ?,Tổng đài làm việc từ mấy giờ?
+gemini-embedding-001,16,True,0.962575035,True,Đơn hàng giao trong bao lâu?,Bao lâu thì đơn hàng được giao?
